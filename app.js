@@ -1,4 +1,4 @@
-// 1. Define your different API URLs
+// 1. Defining our different API URLs
 const TECH_URL =
   "https://api.unsplash.com/search/photos?page=1&query=Technology&client_id=O5KLqyOAKHPTyRQPBT-dpMIKNlwbF3Y3cUddzX3aH2s";
 const NATURE_URL =
@@ -21,7 +21,7 @@ const GREEN_URL =
 
 const POSITIVITY_URL =
   "https://api.unsplash.com/search/photos?page=1&query=Positivite&client_id=O5KLqyOAKHPTyRQPBT-dpMIKNlwbF3Y3cUddzX3aH2s";
-// 2. Create a single reusable function
+// 2. Creating a single reusable function
 function populateImages(apiUrl, className) {
   const images = document.querySelectorAll(className);
 
@@ -40,7 +40,7 @@ function populateImages(apiUrl, className) {
     .catch((err) => console.error(`Error fetching for ${className}:`, err));
 }
 
-// 3. Call the function for each distinct class
+// 3. Calling the function for each distinct class
 populateImages(TECH_URL, "#card_image1");
 populateImages(NATURE_URL, "#card_image2");
 populateImages(TRAVEL_URL, "#card_image3");
